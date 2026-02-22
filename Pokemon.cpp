@@ -209,7 +209,6 @@ PokemonSpecies MEW = {
     100
 };
 
-
 // Class Pokemon
 //
 //
